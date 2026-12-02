@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Locations | Madison Troian Psychotherapy</title>
+<meta name="description" content="In-person psychotherapy in Orillia and Barrie, Ontario, plus secure virtual therapy across the province. Madison Troian Psychotherapy.">
+<meta name="theme-color" content="#2d4a2e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Locations | Madison Troian Psychotherapy">
+<meta property="og:description" content="In-person psychotherapy in Orillia and Barrie, Ontario, plus secure virtual therapy across the province. Madison Troian Psychotherapy.">
+<meta property="og:url" content="https://madisontroian.ca/locations.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest: #2d4a2e;
+  --forest-dark: #1a2e1b;
+  --forest-deep: #0f1d10;
+  --sage: #5a7a5c;
+  --sage-light: #7a9a6d;
+  --sage-muted: #8aab7e;
+  --cream: #f0ede6;
+  --cream-dark: #e4e0d8;
+  --warm-white: #f7f5f0;
+  --off-white: #faf9f6;
+  --gold: #a9a182;
+  --gold-light: #c4bd9f;
+  --gold-warm: #b8a96e;
+  --text-dark: #1a1a1a;
+  --text-body: #3d3d3d;
+  --text-light: #6a6a6a;
+  --text-muted: #999;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+::selection { background: rgba(122,154,109,0.2); color: var(--forest); }
+html { scroll-behavior: smooth; font-size: 16px; scroll-padding-top: 100px; }
+body {
+  font-family: 'Lato', sans-serif; color: var(--text-body);
+  background: var(--warm-white); -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; overflow-x: hidden;
+}
+.skip-link {
+  position: absolute; top: -100px; left: 16px; background: var(--forest);
+  color: var(--cream); padding: 12px 24px; border-radius: 0 0 8px 8px;
+  z-index: 10000; font-size: 14px; text-decoration: none; transition: top .2s;
+}
+.skip-link:focus { top: 0; }
+:focus-visible { outline: 2px solid var(--sage-light); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+}
+
+/* === NAV === */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 20px 48px; display: flex; align-items: center; justify-content: space-between;
+  transition: all .4s; background: white; box-shadow: 0 1px 20px rgba(0,0,0,0.06);
+}
+.nav-brand {
+  font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700;
+  text-decoration: none; color: var(--forest); letter-spacing: -0.5px;
+}
+.nav-brand em { font-style: italic; font-weight: 400; color: var(--sage); }
+.nav-links { display: flex; gap: 32px; list-style: none; }
+.nav-links a {
+  text-decoration: none; font-size: 13px; letter-spacing: 1.5px;
+  text-transform: uppercase; font-weight: 600; color: var(--text-light);
+  position: relative; transition: color .3s;
+}
+.nav-links a::after {
+  content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
+  height: 1.5px; background: var(--forest); transform: scaleX(0);
+  transform-origin: right; transition: transform .3s;
+}
+.nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+.nav-links a:hover { color: var(--forest); }
+.nav-links a.active { color: var(--forest); }
+.nav-links a.active::after { transform: scaleX(1); }
+.nav-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 28px; background: var(--forest); color: var(--cream);
+  border-radius: 50px; text-decoration: none; font-size: 12px;
+  letter-spacing: 2px; text-transform: uppercase; font-weight: 700;
+  transition: all .4s; border: 1.5px solid var(--forest);
+}
+.nav-cta:hover { background: transparent; color: var(--forest); }
+.hamburger {
+  display: none; background: none; border: none; cursor: pointer; padding: 8px;
+  flex-direction: column; gap: 5px;
+}
+.hamburger span {
+  display: block; width: 24px; height: 2px; background: var(--forest);
+  transition: all .3s;
+}
+
+/* === PAGE HERO === */
+.page-hero {
+  padding: 180px 0 100px; background: linear-gradient(170deg, var(--forest-deep) 0%, var(--forest) 50%, #3a5c3c 100%);
+  position: relative; overflow: hidden; text-align: center;
+}
+.page-hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(122,154,109,0.06) 0%, transparent 60%);
+}
+.page-hero .container { position: relative; z-index: 2; }
+.page-hero .label {
+  font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 5px;
+  text-transform: uppercase; color: rgba(240,237,230,0.35); margin-bottom: 24px; font-weight: 700;
+}
+.page-hero h1 {
+  font-family: 'Playfair Display', serif; font-size: clamp(40px, 5vw, 64px);
+  color: var(--cream); font-weight: 700; margin-bottom: 20px; line-height: 1.15;
+}
+.page-hero h1 em { font-style: italic; font-weight: 400; }
+.page-hero .hero-subtitle {
+  font-family: 'Cormorant Garamond', serif; font-size: clamp(18px, 2vw, 22px);
+  color: rgba(240,237,230,0.4); font-style: italic; max-width: 600px; margin: 0 auto; line-height: 1.7;
+}
+.page-hero .hero-line {
+  width: 40px; height: 1px; background: var(--sage-light); margin: 28px auto 0; opacity: 0.4;
+}
+
+/* === CONTAINER === */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
+.narrow { max-width: 800px; }
+
+/* === CONTENT SECTIONS === */
+.content-section { padding: 120px 0; }
+.content-section.alt { background: var(--cream); }
+.content-section.dark { background: var(--forest-deep); }
+.content-section.dark * { color: var(--cream); }
+
+.section-label {
+  font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 5px;
+  text-transform: uppercase; color: var(--sage); margin-bottom: 20px; font-weight: 700;
+}
+.section-title {
+  font-family: 'Playfair Display', serif; font-size: clamp(32px, 3.5vw, 48px);
+  color: var(--forest); font-weight: 700; margin-bottom: 16px; line-height: 1.2;
+}
+.section-title em { font-style: italic; font-weight: 400; color: var(--sage); }
+.section-intro {
+  font-family: 'Cormorant Garamond', serif; font-size: 20px;
+  color: var(--text-light); font-style: italic; line-height: 1.7;
+  margin-bottom: 60px; max-width: 640px;
+}
+.prose {
+  font-family: 'Cormorant Garamond', serif; font-size: 19px;
+  color: var(--text-body); line-height: 1.85;
+}
+.prose p { margin-bottom: 24px; }
+.prose p:first-of-type::first-letter {
+  font-family: 'Playfair Display', serif; font-size: 3.2em; float: left;
+  line-height: 0.85; margin-right: 8px; margin-top: 4px; color: var(--forest);
+  font-weight: 700;
+}
+.prose h3 {
+  font-family: 'Playfair Display', serif; font-size: 26px; color: var(--forest);
+  margin: 48px 0 16px; font-weight: 600;
+}
+.prose blockquote {
+  margin: 40px 0; padding: 32px 40px; border-left: 3px solid var(--sage-light);
+  background: rgba(122,154,109,0.03); border-radius: 0 16px 16px 0;
+  font-style: italic; color: var(--forest); font-size: 21px;
+}
+
+/* === CARDS GRID === */
+.cards-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 28px;
+}
+.card {
+  background: white; border-radius: 20px; padding: 48px 40px;
+  border: 1px solid rgba(45,74,46,0.04); transition: all .4s;
+  position: relative; overflow: hidden;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.06); }
+.card-icon {
+  width: 56px; height: 56px; border-radius: 14px;
+  background: linear-gradient(135deg, var(--forest), var(--sage));
+  display: flex; align-items: center; justify-content: center; margin-bottom: 24px;
+}
+.card-icon svg { width: 24px; height: 24px; fill: white; }
+.card h3 {
+  font-family: 'Playfair Display', serif; font-size: 22px;
+  color: var(--forest); margin-bottom: 12px; font-weight: 600;
+}
+.card p {
+  font-family: 'Cormorant Garamond', serif; font-size: 17px;
+  color: var(--text-body); line-height: 1.75;
+}
+.card .tag {
+  display: inline-block; font-family: 'Lato', sans-serif; font-size: 10px;
+  letter-spacing: 2px; text-transform: uppercase; font-weight: 700;
+  background: rgba(122,154,109,0.08); color: var(--sage);
+  padding: 6px 14px; border-radius: 50px; margin-top: 20px;
+}
+.card ul {
+  list-style: none; margin-top: 16px;
+}
+.card ul li {
+  font-family: 'Cormorant Garamond', serif; font-size: 16px;
+  color: var(--text-body); padding: 8px 0; padding-left: 20px; position: relative;
+  line-height: 1.6;
+}
+.card ul li::before {
+  content: ''; position: absolute; left: 0; top: 16px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--sage-light);
+}
+
+/* === TWO COL LAYOUT === */
+.two-col {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;
+}
+.two-col.wide-left { grid-template-columns: 1.3fr 0.7fr; }
+.two-col.wide-right { grid-template-columns: 0.7fr 1.3fr; }
+
+/* === PHOTO BLOCK === */
+.photo-block {
+  position: relative; border-radius: 24px; overflow: hidden;
+}
+.photo-block img {
+  width: 100%; height: auto; display: block; border-radius: 24px;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.1);
+}
+.photo-block-accent {
+  position: absolute; top: -14px; left: -14px; right: 14px; bottom: 14px;
+  border: 1px solid var(--gold-light); border-radius: 24px; opacity: 0.5;
+}
+
+/* === FEATURE LIST === */
+.feature-list { list-style: none; margin: 32px 0; }
+.feature-list li {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 18px 0; border-bottom: 1px solid rgba(45,74,46,0.04);
+  font-family: 'Cormorant Garamond', serif; font-size: 18px;
+  color: var(--text-body); line-height: 1.7;
+}
+.feature-list li .check-circle {
+  width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;
+  background: rgba(122,154,109,0.08); display: flex;
+  align-items: center; justify-content: center; margin-top: 2px;
+}
+.feature-list li .check-circle svg { width: 14px; height: 14px; fill: var(--sage); }
+
+/* === STATS ROW === */
+.stats-row {
+  display: flex; justify-content: center; gap: 80px; padding: 60px 0;
+  border-top: 1px solid rgba(45,74,46,0.06); border-bottom: 1px solid rgba(45,74,46,0.06);
+  margin: 60px 0;
+}
+.stat { text-align: center; }
+.stat-num {
+  font-family: 'Playfair Display', serif; font-size: 48px;
+  color: var(--forest); font-weight: 700; margin-bottom: 4px;
+}
+.stat-label {
+  font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--text-muted); font-weight: 600;
+}
+
+/* === ACCORDION === */
+.accordion-item {
+  border-bottom: 1px solid rgba(45,74,46,0.06); overflow: hidden;
+}
+.accordion-btn {
+  width: 100%; background: none; border: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 28px 0; text-align: left;
+  font-family: 'Playfair Display', serif; font-size: 20px;
+  color: var(--forest); font-weight: 600; transition: color .3s;
+}
+.accordion-btn:hover { color: var(--sage); }
+.accordion-btn svg {
+  width: 20px; height: 20px; fill: var(--sage); transition: transform .3s; flex-shrink: 0;
+}
+.accordion-btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.accordion-panel {
+  max-height: 0; overflow: hidden; transition: max-height .4s ease;
+}
+.accordion-panel-inner {
+  padding: 0 0 28px;
+  font-family: 'Cormorant Garamond', serif; font-size: 18px;
+  color: var(--text-body); line-height: 1.8;
+}
+
+/* === CTA BANNER === */
+.cta-banner {
+  padding: 100px 0; text-align: center;
+  background: linear-gradient(140deg, var(--forest-deep) 0%, var(--forest) 50%, #3a5c3c 100%);
+  position: relative;
+}
+.cta-banner h2 {
+  font-family: 'Playfair Display', serif; font-size: clamp(30px, 3.5vw, 44px);
+  color: var(--cream); margin-bottom: 16px;
+}
+.cta-banner h2 em { font-style: italic; font-weight: 400; }
+.cta-banner p {
+  font-family: 'Cormorant Garamond', serif; font-size: 20px;
+  color: rgba(240,237,230,0.4); font-style: italic; margin-bottom: 40px;
+}
+.cta-banner .btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 18px 44px; background: transparent; color: var(--cream);
+  border: 1.5px solid rgba(240,237,230,0.2); border-radius: 50px;
+  text-decoration: none; font-size: 12px; letter-spacing: 3px;
+  text-transform: uppercase; font-weight: 700; transition: all .4s;
+  font-family: 'Lato', sans-serif;
+}
+.cta-banner .btn:hover { background: var(--cream); color: var(--forest); border-color: var(--cream); }
+
+/* === CONTACT FORM === */
+.contact-form { max-width: 600px; }
+.form-group { margin-bottom: 24px; }
+.form-group label {
+  display: block; font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  color: var(--text-light); margin-bottom: 8px; font-weight: 700;
+}
+.form-group input, .form-group textarea, .form-group select {
+  width: 100%; padding: 16px 20px; border: 1px solid rgba(45,74,46,0.08);
+  border-radius: 12px; font-family: 'Lato', sans-serif; font-size: 15px;
+  color: var(--text-body); background: white; transition: border-color .3s;
+  -webkit-appearance: none;
+}
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+  border-color: var(--sage); outline: none;
+}
+.form-group textarea { resize: vertical; min-height: 140px; }
+.submit-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 18px 48px; background: var(--forest); color: var(--cream);
+  border: none; border-radius: 50px; cursor: pointer; font-size: 12px;
+  letter-spacing: 3px; text-transform: uppercase; font-weight: 700;
+  transition: all .4s; font-family: 'Lato', sans-serif;
+}
+.submit-btn:hover { background: var(--forest-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(45,74,46,0.2); }
+
+/* === LOCATION CARDS === */
+.loc-card {
+  background: var(--off-white); border-radius: 20px; padding: 52px 36px;
+  border: 1px solid rgba(45,74,46,0.03); transition: all .4s;
+}
+.loc-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.05); }
+.loc-icon {
+  width: 52px; height: 52px; border-radius: 14px;
+  background: linear-gradient(135deg, var(--forest), var(--sage));
+  display: flex; align-items: center; justify-content: center; margin-bottom: 20px;
+}
+.loc-icon svg { width: 22px; height: 22px; fill: white; }
+.loc-card h3 {
+  font-family: 'Playfair Display', serif; font-size: 22px;
+  color: var(--forest); margin-bottom: 8px;
+}
+.loc-card .loc-address {
+  font-family: 'Cormorant Garamond', serif; font-size: 17px;
+  color: var(--text-light); font-style: italic; margin-bottom: 16px; line-height: 1.6;
+}
+.loc-card .loc-details {
+  font-size: 14px; color: var(--text-body); line-height: 1.8;
+}
+
+/* === FOOTER === */
+footer {
+  background: var(--forest-deep); padding: 80px 0 40px; position: relative;
+}
+footer::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(122,154,109,0.15), transparent);
+}
+.footer-grid {
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 64px;
+}
+.footer-brand-col .footer-brand {
+  font-family: 'Playfair Display', serif; font-size: 24px; color: var(--cream); margin-bottom: 6px;
+}
+.footer-brand-col .footer-brand em { font-style: italic; color: var(--sage-light); font-weight: 400; }
+.footer-brand-col .footer-tagline {
+  font-family: 'Cormorant Garamond', serif; font-size: 17px;
+  color: rgba(240,237,230,0.3); font-style: italic; margin-bottom: 24px; line-height: 1.5;
+}
+.footer-social { display: flex; gap: 10px; }
+.footer-social a {
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.07); display: flex;
+  align-items: center; justify-content: center; transition: all .3s;
+}
+.footer-social a:hover { border-color: var(--sage-light); background: rgba(255,255,255,0.05); }
+.footer-social a svg { width: 15px; height: 15px; fill: rgba(240,237,230,0.4); transition: fill .3s; }
+.footer-social a:hover svg { fill: var(--cream); }
+.footer-col h4 {
+  font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 4px;
+  text-transform: uppercase; color: rgba(240,237,230,0.25); margin-bottom: 22px; font-weight: 700;
+}
+.footer-col a {
+  display: block; color: rgba(240,237,230,0.45); text-decoration: none;
+  margin-bottom: 14px; transition: all .3s;
+  font-family: 'Cormorant Garamond', serif; font-size: 17px;
+}
+.footer-col a:hover { color: var(--cream); transform: translateX(4px); }
+.footer-crisis {
+  margin-top: 40px; padding: 28px 32px; border-radius: 14px;
+  background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.04);
+}
+.footer-crisis-title {
+  font-family: 'Lato', sans-serif; font-size: 10px; letter-spacing: 3px;
+  text-transform: uppercase; color: rgba(240,237,230,0.3); margin-bottom: 12px; font-weight: 700;
+}
+.footer-crisis-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.footer-crisis-links a {
+  color: rgba(240,237,230,0.35); font-size: 13.5px; text-decoration: none;
+  font-family: 'Lato', sans-serif; transition: color .3s; white-space: nowrap;
+}
+.footer-crisis-links a:hover { color: var(--cream); }
+.footer-crisis-links a span { color: rgba(240,237,230,0.15); margin-left: 4px; }
+.footer-bottom {
+  padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.04);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.footer-bottom .copyright { font-size: 13px; color: rgba(240,237,230,0.2); }
+.footer-bottom .footer-legal { display: flex; gap: 24px; }
+.footer-bottom .footer-legal a {
+  color: rgba(240,237,230,0.2); text-decoration: none; font-size: 12px;
+  letter-spacing: 1px; transition: color .3s; font-family: 'Lato', sans-serif;
+}
+.footer-bottom .footer-legal a:hover { color: rgba(240,237,230,0.5); }
+.footer-associations {
+  text-align: center; padding: 20px 0 0; margin-top: 28px;
+  border-top: 1px solid rgba(255,255,255,0.03);
+}
+.footer-associations span {
+  font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 2px;
+  color: rgba(240,237,230,0.15); text-transform: uppercase;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1024px) {
+  .container { padding: 0 32px; }
+  .two-col { grid-template-columns: 1fr; gap: 48px; }
+  .two-col.wide-left, .two-col.wide-right { grid-template-columns: 1fr; }
+  .stats-row { gap: 40px; flex-wrap: wrap; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+}
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+  nav { padding: 16px 24px; }
+  .page-hero { padding: 140px 0 80px; }
+  .content-section { padding: 80px 0; }
+  .cards-grid { grid-template-columns: 1fr; }
+  .stats-row { flex-direction: column; gap: 32px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+}
+
+/* === MOBILE NAV === */
+.mob-nav {
+  display: none; position: fixed; inset: 0;
+  background: var(--forest-deep); z-index: 200;
+  flex-direction: column; align-items: center; justify-content: center; gap: 0;
+  opacity: 0; transition: opacity .3s;
+}
+.mob-nav.open { display: flex; opacity: 1; }
+.mob-nav a {
+  color: var(--cream); text-decoration: none; font-family: 'Playfair Display', serif;
+  font-size: 30px; padding: 14px 0; transition: color .3s;
+  opacity: 0; transform: translateY(16px);
+}
+.mob-nav.open a { animation: mobIn .4s ease forwards; }
+.mob-nav.open a:nth-child(2) { animation-delay: .04s; }
+.mob-nav.open a:nth-child(3) { animation-delay: .08s; }
+.mob-nav.open a:nth-child(4) { animation-delay: .12s; }
+.mob-nav.open a:nth-child(5) { animation-delay: .16s; }
+.mob-nav.open a:nth-child(6) { animation-delay: .2s; }
+.mob-nav.open a:nth-child(7) { animation-delay: .24s; }
+.mob-nav.open a:nth-child(8) { animation-delay: .28s; }
+@keyframes mobIn { to { opacity: 1; transform: translateY(0); } }
+.mob-nav .close-btn {
+  position: absolute; top: 24px; right: 28px; background: none; border: none;
+  color: var(--cream); font-size: 28px; cursor: pointer; width: 48px; height: 48px;
+  display: flex; align-items: center; justify-content: center;
+}
+.mob-nav .mob-nav-cta {
+  margin-top: 20px; padding: 16px 44px; border: 1px solid rgba(240,237,230,0.15);
+  border-radius: 50px; font-family: 'Lato', sans-serif; font-size: 12px;
+  letter-spacing: 3px; text-transform: uppercase; font-weight: 700;
+}
+
+/* === REVEAL ANIMATION === */
+.reveal {
+  opacity: 1; transform: translateY(0);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.animate { opacity: 0; transform: translateY(28px); }
+.reveal.animate.visible { opacity: 1; transform: translateY(0); }
+
+@media print {
+  nav, .mob-nav, .page-hero::before { display: none !important; }
+  .page-hero { background: #f5f5f5 !important; padding: 40px 0; }
+  .page-hero h1 { color: #000 !important; }
+  body { color: #000; background: #fff; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  section { padding: 30px 0; page-break-inside: avoid; }
+  footer { background: #f5f5f5 !important; }
+  footer * { color: #333 !important; }
+}
+
+/* Stock image treatments */
+.img-banner { width:100%; height:160px; object-fit:cover; display:block; border:none; }
+.img-bg-section { position:relative; background-size:cover; background-position:center; overflow:hidden; }
+.img-bg-section::before { content:''; position:absolute; inset:0; background:rgba(45,74,46,0.85); }
+.img-bg-section .container, .img-bg-section .container.narrow { position:relative; z-index:1; }
+.img-bg-section .section-label, .img-bg-section .section-title, .img-bg-section .section-title em,
+.img-bg-section .prose, .img-bg-section .prose p, .img-bg-section .prose h3,
+.img-bg-section p, .img-bg-section h3, .img-bg-section h4, .img-bg-section li { color:rgba(240,237,230,0.92) !important; }
+.img-bg-section .section-label { border-color:rgba(240,237,230,0.25) !important; color:rgba(240,237,230,0.6) !important; }
+.img-bg-section .section-title em { color:var(--gold) !important; }
+.img-accent { border-radius:16px; box-shadow:0 12px 30px rgba(0,0,0,0.08); }
+
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<nav>
+  <div style="display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1200px;margin:0 auto;">
+    <a href="/" class="nav-brand">Madison Troian <em>Psychotherapy</em></a>
+    <ul class="nav-links">
+      <li><a href="/about">About</a></li>
+      <li><a href="/approach">Approach</a></li>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/modalities">Modalities</a></li>
+      <li><a href="/locations" class="active">Locations</a></li>
+      <li><a href="/faq">FAQ</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <a href="https://madisontroian.janeapp.com" target="_blank" class="nav-cta">Book Appt</a>
+    <button class="hamburger" onclick="document.getElementById('mobNav').classList.add('open')" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mob-nav" id="mobNav" role="dialog" aria-label="Mobile menu">
+  <button class="close-btn" onclick="this.parentElement.classList.remove('open')" aria-label="Close menu">&times;</button>
+  <a href="/about">About</a>
+  <a href="/approach">Approach</a>
+  <a href="/services">Services</a>
+  <a href="/modalities">Modalities</a>
+  <a href="/locations">Locations</a>
+  <a href="/faq">FAQ</a>
+  <a href="/contact">Contact</a>
+  <a href="https://madisontroian.janeapp.com" target="_blank" class="mob-nav-cta">Book Appt</a>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="label">Locations</div>
+    <h1>In Person &amp; <em>Virtual</em></h1>
+    <p class="hero-subtitle">Three flexible ways to access therapy &mdash; wherever you feel most comfortable.</p>
+    <div class="hero-line"></div>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="container">
+    <div class="cards-grid" style="grid-template-columns: repeat(3, 1fr);">
+      <div class="loc-card reveal">
+        <img src="Orillia-Ontario.webp" alt="Welcome to Orillia sign" style="width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:16px;">
+        <h3>Orillia</h3>
+        <div class="loc-address">Couch Counselling &amp; Psychotherapy<br>10 Mississaga St E, Orillia, ON</div>
+        <div class="loc-details">
+          Located in the heart of downtown Orillia, steps from the waterfront. Street parking and municipal lots available nearby. Accessible entrance.
+        </div>
+      </div>
+      <div class="loc-card reveal">
+        <img src="2020-11-09-city-of-barrie-sign-rb-4.png" alt="Welcome to Barrie sign" style="width:100%;height:120px;object-fit:cover;border-radius:12px;margin-bottom:16px;">
+        <h3>Barrie</h3>
+        <div class="loc-address">Long &amp; Short Therapy Collective<br>Barrie, ON</div>
+        <div class="loc-details">
+          Conveniently located in downtown Barrie. Close to public transit and municipal parking. Private, comfortable second-floor suite.
+        </div>
+      </div>
+      <div class="loc-card reveal">
+        <div class="loc-icon"><svg viewBox="0 0 24 24"><path d="M15 10V4c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2v-6h-2v2H5V6h8v4h2zm4 .5l-2.5 2.5-1.41-1.41 3.5-3.5L15.09 4.59 16.5 3.17 21 7.67l-4.5 4.5-1.41-1.41 2.91-2.91v2.65z"/></svg></div>
+        <h3>Virtual (Ontario-Wide)</h3>
+        <div class="loc-address">Secure video therapy<br>Anywhere in Ontario</div>
+        <div class="loc-details">
+          Therapy from the comfort of your own space. All you need is a private room, a stable internet connection, and a device with a camera. Sessions conducted via secure, PHIPA-compliant video platform.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section alt">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <div class="section-label reveal">Orillia Office</div>
+        <h2 class="section-title reveal">Downtown <em>Orillia</em></h2>
+        <div class="prose reveal">
+          <p>My Orillia office is nestled in the historic downtown core, just a short walk from the beautiful Couchiching waterfront. The space is warm, private, and designed to feel like a calm retreat from the outside world. Natural light, comfortable seating, and a quiet atmosphere create the ideal environment for deep, meaningful work.</p>
+          <h3>Getting Here</h3>
+          <p>The office is at 10 Mississaga Street East, inside Couch Counselling &amp; Psychotherapy. Street parking is available on surrounding streets, and the municipal parking lots on West Street and Andrew Street are a short walk away. The building has an accessible entrance at street level.</p>
+        </div>
+        <ul class="feature-list reveal">
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Free street parking available</li>
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Accessible entrance</li>
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Private, soundproofed office</li>
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Walking distance from downtown shops &amp; cafes</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-label reveal">Barrie Office</div>
+        <h2 class="section-title reveal">Downtown <em>Barrie</em></h2>
+        <div class="prose reveal">
+          <p>My Barrie location is at the Long &amp; Short Therapy Collective, right in the vibrant downtown core. The second-floor suite offers a quiet, private space that&rsquo;s easy to find and comfortable from the moment you walk in. Whether you&rsquo;re coming from the Barrie area or driving in from surrounding communities, this central location makes access simple.</p>
+          <h3>Getting Here</h3>
+          <p>Located at the Long &amp; Short Therapy Collective in downtown Barrie. Municipal parking is available nearby and the location is also accessible by Barrie Transit, with stops within walking distance.</p>
+        </div>
+        <ul class="feature-list reveal">
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Municipal parking nearby</li>
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Accessible by Barrie Transit</li>
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Second-floor suite</li>
+          <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Central downtown location</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="container narrow">
+    <div class="reveal" style="float:right;width:220px;margin:0 0 24px 32px;">
+      <img src="madison-005.jpg" alt="Madison Troian" loading="lazy" style="width:100%;border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,0.08);">
+    </div>
+    <div class="section-label reveal">Virtual Therapy</div>
+    <h2 class="section-title reveal">Therapy From <em>Anywhere in Ontario</em></h2>
+    <div class="prose reveal">
+      <p>Virtual therapy offers all the benefits of in-person sessions with the added convenience of being able to connect from wherever you are. Whether you live in a rural community without easy access to mental health services, have a busy schedule that makes office visits difficult, or simply prefer the comfort of your own space &mdash; virtual therapy is a fully effective option.</p>
+      <h3>How Virtual Sessions Work</h3>
+      <p>Before your first session, you&rsquo;ll receive a secure link to our PHIPA-compliant video platform. All you need is a private room with a closed door, a stable internet connection, and a device with a camera and microphone. Sessions run exactly as they would in person &mdash; same duration, same depth, same quality of care.</p>
+      <h3>Is Virtual Therapy Right for Me?</h3>
+      <p>Research consistently shows that virtual therapy is just as effective as in-person therapy for most concerns, including anxiety, depression, stress, and relationship issues. The key ingredient is the therapeutic relationship &mdash; and that connection transcends the medium.</p>
+    </div>
+    <ul class="feature-list reveal">
+      <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>PHIPA-compliant, encrypted video platform</li>
+      <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Available to anyone residing in Ontario</li>
+      <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Same session quality as in-person</li>
+      <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>No commute &mdash; fit therapy into your schedule</li>
+      <li><div class="check-circle"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>Ideal for rural &amp; remote communities</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2 class="reveal">Ready to <em>Begin?</em></h2>
+    <p class="reveal">Book your free 15-minute consultation today.</p>
+    <a href="https://madisontroian.janeapp.com" target="_blank" class="btn reveal">Book Appt &rarr;</a>
+  </div>
+</section>
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-brand">Madison Troian <em>Psychotherapy</em></div>
+        <div class="footer-tagline">Your story deserves to be heard.<br>Warm, collaborative therapy in Ontario.</div>
+        <div class="footer-social">
+          <a href="https://instagram.com/madisontroianpsychotherapy" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="/about">About</a>
+        <a href="/approach">Approach</a>
+        <a href="/services">Services</a>
+        <a href="/locations">Locations</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="/faq">FAQ</a>
+        <a href="/contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Locations</h4>
+        <a href="/locations">Orillia</a>
+        <a href="/locations">Barrie</a>
+        <a href="/locations">Virtual (Ontario)</a>
+      </div>
+    </div>
+    <div class="footer-crisis">
+      <div class="footer-crisis-title">Crisis &amp; Emergency Resources</div>
+      <div class="footer-crisis-links">
+        <a href="tel:988">988 Suicide &amp; Crisis Lifeline <span>(call or text 988)</span></a>
+        <a href="tel:18334564566">Talk Suicide Canada <span>1-833-456-4566</span></a>
+        <a href="tel:911">Emergency Services <span>911</span></a>
+        <a href="https://www.crisisservicescanada.ca" target="_blank" rel="noopener">Crisis Services Canada</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="copyright">&copy; 2026 Madison Troian Psychotherapy. All rights reserved.</div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-associations">
+      <span>Registered with the College of Registered Psychotherapists of Ontario (CRPO)</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Reveal on scroll
+// Mark below-fold elements for animation, leave above-fold visible
+document.querySelectorAll('.reveal').forEach(el => {
+  const rect = el.getBoundingClientRect();
+  if (rect.top >= window.innerHeight) {
+    el.classList.add('animate');
+  }
+});
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal.animate').forEach(el => observer.observe(el));
+
+// Accordion
+document.querySelectorAll('.accordion-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const panel = btn.nextElementSibling;
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', !expanded);
+    panel.style.m
