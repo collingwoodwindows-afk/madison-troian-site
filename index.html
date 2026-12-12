@@ -43,6 +43,7 @@
   --forest-dark: #1a2e1b;
   --forest-deep: #0f1d10;
   --sage: #5a7a5c;
+  --sage-ink: #3e5c42;
   --sage-light: #7a9a6d;
   --sage-muted: #8aab7e;
   --cream: #f0ede6;
@@ -103,7 +104,7 @@ body {
 .loader-brand em { font-style: italic; color: var(--sage-light); font-weight: 400; }
 .loader-sub {
   font-size: 11px; letter-spacing: 6px; text-transform: uppercase;
-  color: rgba(240,237,230,0.3); margin-top: 10px;
+  color: rgba(240,237,230,0.72); margin-top: 10px;
   opacity: 0; animation: ldFade .6s ease .5s forwards;
 }
 .loader-bar {
@@ -466,7 +467,7 @@ nav:not(.scrolled) .hamburger span { background: var(--cream); }
   margin-top: 40px; padding-top: 40px;
   border-top: 1px solid rgba(45,74,46,0.06);
 }
-.about-value h5 { font-size: 14px; letter-spacing: 0.5px; margin-bottom: 6px; color: var(--forest); }
+.about-value h5, .about-value h3.av { font-size: 14px; letter-spacing: 0.5px; margin-bottom: 6px; color: var(--forest); }
 .about-value p { font-size: 14px; color: var(--text-light); line-height: 1.65; margin: 0; }
 
 /* === STATS === */
@@ -594,7 +595,7 @@ nav:not(.scrolled) .hamburger span { background: var(--cream); }
 .modality-body p { font-size: 15px; line-height: 1.8; color: var(--text-light); margin: 0; }
 .modality-tag {
   display: inline-block; font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
-  background: rgba(122,154,109,0.08); color: var(--sage); padding: 5px 12px;
+  background: rgba(122,154,109,0.08); color: var(--sage-ink, #3e5c42); padding: 5px 12px;
   border-radius: 20px; margin-top: 14px; font-weight: 700;
 }
 
@@ -930,7 +931,7 @@ footer::before {
 .footer-brand-col .footer-brand em { font-style: italic; color: var(--sage-light); font-weight: 400; }
 .footer-brand-col .footer-tagline {
   font-family: 'Cormorant Garamond', serif; font-size: 17px;
-  color: rgba(240,237,230,0.3); font-style: italic; margin-bottom: 24px; line-height: 1.5;
+  color: rgba(240,237,230,0.74); font-style: italic; margin-bottom: 24px; line-height: 1.5;
 }
 .footer-social { display: flex; gap: 10px; }
 .footer-social a {
@@ -941,12 +942,13 @@ footer::before {
 .footer-social a:hover { border-color: var(--sage-light); background: rgba(255,255,255,0.05); }
 .footer-social a svg { width: 15px; height: 15px; fill: rgba(240,237,230,0.4); transition: fill .3s; }
 .footer-social a:hover svg { fill: var(--cream); }
-.footer-col h4 {
+.footer-col h4, .footer-col h2.fh {
+  line-height: 1.4;
   font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 4px;
-  text-transform: uppercase; color: rgba(240,237,230,0.25); margin-bottom: 22px; font-weight: 700;
+  text-transform: uppercase; color: rgba(240,237,230,0.66); margin-bottom: 22px; font-weight: 700;
 }
 .footer-col a {
-  display: block; color: rgba(240,237,230,0.45); text-decoration: none;
+  display: block; color: rgba(240,237,230,0.8); text-decoration: none;
   font-size: 15px; margin-bottom: 14px; transition: all .3s;
   font-family: 'Cormorant Garamond', serif; font-size: 17px;
 }
@@ -955,10 +957,10 @@ footer::before {
   padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.04);
   display: flex; justify-content: space-between; align-items: center;
 }
-.footer-bottom .copyright { font-size: 13px; color: rgba(240,237,230,0.2); }
+.footer-bottom .copyright { font-size: 13px; color: rgba(240,237,230,0.62); }
 .footer-bottom .footer-legal { display: flex; gap: 24px; }
 .footer-bottom .footer-legal a {
-  color: rgba(240,237,230,0.2); text-decoration: none; font-size: 12px;
+  color: rgba(240,237,230,0.62); text-decoration: none; font-size: 12px;
   letter-spacing: 1px; transition: color .3s; font-family: 'Lato', sans-serif;
 }
 .footer-bottom .footer-legal a:hover { color: rgba(240,237,230,0.5); }
@@ -968,24 +970,24 @@ footer::before {
 }
 .footer-crisis-title {
   font-family: 'Lato', sans-serif; font-size: 10px; letter-spacing: 3px;
-  text-transform: uppercase; color: rgba(240,237,230,0.3); margin-bottom: 12px; font-weight: 700;
+  text-transform: uppercase; color: rgba(240,237,230,0.7); margin-bottom: 12px; font-weight: 700;
 }
 .footer-crisis-links {
   display: flex; flex-wrap: wrap; gap: 8px 24px;
 }
 .footer-crisis-links a {
-  color: rgba(240,237,230,0.35); font-size: 13.5px; text-decoration: none;
+  color: rgba(240,237,230,0.9); font-size: 13.5px; text-decoration: none;
   font-family: 'Lato', sans-serif; transition: color .3s; white-space: nowrap;
 }
 .footer-crisis-links a:hover { color: var(--cream); }
-.footer-crisis-links a span { color: rgba(240,237,230,0.15); margin-left: 4px; }
+.footer-crisis-links a span { color: rgba(240,237,230,0.62); margin-left: 4px; }
 .footer-associations {
   text-align: center; padding: 20px 0 0; margin-top: 28px;
   border-top: 1px solid rgba(255,255,255,0.03);
 }
 .footer-associations span {
   font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 2px;
-  color: rgba(240,237,230,0.15); text-transform: uppercase;
+  color: rgba(240,237,230,0.58); text-transform: uppercase;
 }
 
 /* === FLOATING CTA (mobile) === */
@@ -1158,7 +1160,7 @@ footer::before {
 <a href="#main" class="skip-link">Skip to main content</a>
 
 <!-- LOADER -->
-<div class="loader" id="loader">
+<div class="loader" id="loader" aria-hidden="true">
   <div class="loader-brand">Madison Troian <em>Psychotherapy</em></div>
   <div class="loader-sub">Your Story Deserves to Be Heard</div>
   <div class="loader-bar"></div>
@@ -1319,15 +1321,15 @@ footer::before {
         <div class="signature reveal reveal-delay-3">&mdash; Madison</div>
         <div class="about-values reveal reveal-delay-4">
           <div class="about-value">
-            <h5>Warm</h5>
+            <h3 class="av">Warm</h3>
             <p>Creating a space that feels like a conversation, not a clinical assessment.</p>
           </div>
           <div class="about-value">
-            <h5>Collaborative</h5>
+            <h3 class="av">Collaborative</h3>
             <p>We work together. You're the expert on your own life.</p>
           </div>
           <div class="about-value">
-            <h5>Non-Judgmental</h5>
+            <h3 class="av">Non-Judgmental</h3>
             <p>No labels, no assumptions. Just genuine support.</p>
           </div>
         </div>
@@ -1838,20 +1840,20 @@ footer::before {
         </div>
       </div>
       <div class="footer-col">
-        <h4>Navigation</h4>
+        <h2 class="fh">Navigation</h2>
         <a href="#about">About</a>
         <a href="#approach">Approach</a>
         <a href="#services">Services</a>
         <a href="#locations">Locations</a>
       </div>
       <div class="footer-col">
-        <h4>Support</h4>
+        <h2 class="fh">Support</h2>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
         <a href="#process">How to Book</a>
       </div>
       <div class="footer-col">
-        <h4>Locations</h4>
+        <h2 class="fh">Locations</h2>
         <a href="#locations">Orillia</a>
         <a href="#locations">Barrie</a>
         <a href="#locations">Virtual (Ontario)</a>

@@ -22,6 +22,7 @@
   --forest-dark: #1a2e1b;
   --forest-deep: #0f1d10;
   --sage: #5a7a5c;
+  --sage-ink: #3e5c42;
   --sage-light: #7a9a6d;
   --sage-muted: #8aab7e;
   --cream: #f0ede6;
@@ -141,7 +142,7 @@ nav {
 
 .section-label {
   font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 5px;
-  text-transform: uppercase; color: var(--sage); margin-bottom: 20px; font-weight: 700;
+  text-transform: uppercase; color: var(--sage-ink, #3e5c42); margin-bottom: 20px; font-weight: 700;
 }
 .section-title {
   font-family: 'Playfair Display', serif; font-size: clamp(32px, 3.5vw, 48px);
@@ -201,7 +202,7 @@ nav {
 .card .tag {
   display: inline-block; font-family: 'Lato', sans-serif; font-size: 10px;
   letter-spacing: 2px; text-transform: uppercase; font-weight: 700;
-  background: rgba(122,154,109,0.08); color: var(--sage);
+  background: rgba(122,154,109,0.08); color: var(--sage-ink, #3e5c42);
   padding: 6px 14px; border-radius: 50px; margin-top: 20px;
 }
 .card ul {
@@ -385,7 +386,7 @@ footer::before {
 .footer-brand-col .footer-brand em { font-style: italic; color: var(--sage-light); font-weight: 400; }
 .footer-brand-col .footer-tagline {
   font-family: 'Cormorant Garamond', serif; font-size: 17px;
-  color: rgba(240,237,230,0.3); font-style: italic; margin-bottom: 24px; line-height: 1.5;
+  color: rgba(240,237,230,0.74); font-style: italic; margin-bottom: 24px; line-height: 1.5;
 }
 .footer-social { display: flex; gap: 10px; }
 .footer-social a {
@@ -396,12 +397,13 @@ footer::before {
 .footer-social a:hover { border-color: var(--sage-light); background: rgba(255,255,255,0.05); }
 .footer-social a svg { width: 15px; height: 15px; fill: rgba(240,237,230,0.4); transition: fill .3s; }
 .footer-social a:hover svg { fill: var(--cream); }
-.footer-col h4 {
+.footer-col h4, .footer-col h2.fh {
+  line-height: 1.4;
   font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 4px;
-  text-transform: uppercase; color: rgba(240,237,230,0.25); margin-bottom: 22px; font-weight: 700;
+  text-transform: uppercase; color: rgba(240,237,230,0.66); margin-bottom: 22px; font-weight: 700;
 }
 .footer-col a {
-  display: block; color: rgba(240,237,230,0.45); text-decoration: none;
+  display: block; color: rgba(240,237,230,0.8); text-decoration: none;
   margin-bottom: 14px; transition: all .3s;
   font-family: 'Cormorant Garamond', serif; font-size: 17px;
 }
@@ -412,23 +414,23 @@ footer::before {
 }
 .footer-crisis-title {
   font-family: 'Lato', sans-serif; font-size: 10px; letter-spacing: 3px;
-  text-transform: uppercase; color: rgba(240,237,230,0.3); margin-bottom: 12px; font-weight: 700;
+  text-transform: uppercase; color: rgba(240,237,230,0.7); margin-bottom: 12px; font-weight: 700;
 }
 .footer-crisis-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .footer-crisis-links a {
-  color: rgba(240,237,230,0.35); font-size: 13.5px; text-decoration: none;
+  color: rgba(240,237,230,0.9); font-size: 13.5px; text-decoration: none;
   font-family: 'Lato', sans-serif; transition: color .3s; white-space: nowrap;
 }
 .footer-crisis-links a:hover { color: var(--cream); }
-.footer-crisis-links a span { color: rgba(240,237,230,0.15); margin-left: 4px; }
+.footer-crisis-links a span { color: rgba(240,237,230,0.62); margin-left: 4px; }
 .footer-bottom {
   padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.04);
   display: flex; justify-content: space-between; align-items: center;
 }
-.footer-bottom .copyright { font-size: 13px; color: rgba(240,237,230,0.2); }
+.footer-bottom .copyright { font-size: 13px; color: rgba(240,237,230,0.62); }
 .footer-bottom .footer-legal { display: flex; gap: 24px; }
 .footer-bottom .footer-legal a {
-  color: rgba(240,237,230,0.2); text-decoration: none; font-size: 12px;
+  color: rgba(240,237,230,0.62); text-decoration: none; font-size: 12px;
   letter-spacing: 1px; transition: color .3s; font-family: 'Lato', sans-serif;
 }
 .footer-bottom .footer-legal a:hover { color: rgba(240,237,230,0.5); }
@@ -438,7 +440,7 @@ footer::before {
 }
 .footer-associations span {
   font-family: 'Lato', sans-serif; font-size: 11px; letter-spacing: 2px;
-  color: rgba(240,237,230,0.15); text-transform: uppercase;
+  color: rgba(240,237,230,0.58); text-transform: uppercase;
 }
 
 /* === RESPONSIVE === */
@@ -633,7 +635,6 @@ footer::before {
   </div>
 </section>
 
-</main>
 
 <section class="cta-banner">
   <div class="container">
@@ -642,6 +643,7 @@ footer::before {
     <a href="https://madisontroian.janeapp.com" target="_blank" class="btn reveal">Book Appt &rarr;</a>
   </div>
 </section>
+</main>
 
 <footer role="contentinfo">
   <div class="container">
@@ -659,19 +661,19 @@ footer::before {
         </div>
       </div>
       <div class="footer-col">
-        <h4>Navigation</h4>
+        <h2 class="fh">Navigation</h2>
         <a href="/about">About</a>
         <a href="/approach">Approach</a>
         <a href="/services">Services</a>
         <a href="/locations">Locations</a>
       </div>
       <div class="footer-col">
-        <h4>Support</h4>
+        <h2 class="fh">Support</h2>
         <a href="/faq">FAQ</a>
         <a href="/contact">Contact</a>
       </div>
       <div class="footer-col">
-        <h4>Locations</h4>
+        <h2 class="fh">Locations</h2>
         <a href="/locations">Orillia</a>
         <a href="/locations">Barrie</a>
         <a href="/locations">Virtual (Ontario)</a>
