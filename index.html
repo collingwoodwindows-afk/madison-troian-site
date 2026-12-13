@@ -13,7 +13,8 @@
 <meta property="og:image" content="https://madisontroian.ca/madison-hero.jpg">
 <meta name="description" content="Warm, collaborative therapy for anxiety, depression, relationships and growth with Madison Troian, RP. In person in Orillia and Barrie, or virtual across Ontario.">
 <meta name="theme-color" content="#2d4a2e">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+<link rel="icon" type="image/svg+xml" href="/brand/mt-icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <!-- Open Graph / Social -->
 <meta name="twitter:card" content="summary_large_image">
 <!-- Schema.org Structured Data -->
@@ -1152,6 +1153,11 @@ footer::before {
 .img-bg-section .section-title em { color:var(--gold) !important; }
 .img-accent { border-radius:16px; box-shadow:0 12px 30px rgba(0,0,0,0.08); }
 
+
+.nav-brand{display:flex;align-items:center}.nav-brand img{height:44px;width:auto;display:block}.nav-brand .nb-dark{display:none}
+.footer-brand img{height:52px;width:auto;display:block}
+@media (max-width:600px){.nav-brand img{height:38px}}
+nav:not(.scrolled) .nav-brand .nb-dark{display:block}nav:not(.scrolled) .nav-brand .nb-light{display:none}
 </style>
 </head>
 <body>
@@ -1159,20 +1165,13 @@ footer::before {
 <!-- SKIP LINK (Accessibility) -->
 <a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- LOADER -->
-<div class="loader" id="loader" aria-hidden="true">
-  <div class="loader-brand">Madison Troian <em>Psychotherapy</em></div>
-  <div class="loader-sub">Your Story Deserves to Be Heard</div>
-  <div class="loader-bar"></div>
-</div>
-
 <!-- SCROLL PROGRESS -->
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- NAV -->
 <nav id="mainNav" role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
-    <a href="#" class="nav-brand" aria-label="Madison Troian Psychotherapy — Home">Madison Troian <em>Psychotherapy</em></a>
+    <a href="#" class="nav-brand" aria-label="Madison Troian Psychotherapy — Home"><img class="nb-light" src="/brand/mt-lockup-forest.svg" alt="Madison Troian, Registered Psychotherapist" width="208" height="44"><img class="nb-dark" src="/brand/mt-lockup-cream.svg" alt="" width="208" height="44"></a>
     <ul class="nav-links">
       <li><a href="/about">About</a></li>
       <li><a href="/approach">Approach</a></li>
@@ -1343,22 +1342,22 @@ footer::before {
   <div class="container">
     <div class="stats-grid">
       <div class="stat-item reveal">
-        <div class="stat-number"><span class="counter" data-target="3">0</span><span class="stat-suffix">+</span></div>
+        <div class="stat-number"><span class="counter" data-target="3">3</span><span class="stat-suffix">+</span></div>
         <div class="stat-label">Locations</div>
         <div class="stat-divider"></div>
       </div>
       <div class="stat-item reveal reveal-delay-1">
-        <div class="stat-number"><span class="counter" data-target="50">0</span><span class="stat-suffix">min</span></div>
+        <div class="stat-number"><span class="counter" data-target="50">50</span><span class="stat-suffix">min</span></div>
         <div class="stat-label">Per Session</div>
         <div class="stat-divider"></div>
       </div>
       <div class="stat-item reveal reveal-delay-2">
-        <div class="stat-number"><span class="counter" data-target="15">0</span><span class="stat-suffix">min</span></div>
+        <div class="stat-number"><span class="counter" data-target="15">15</span><span class="stat-suffix">min</span></div>
         <div class="stat-label">Free Consult</div>
         <div class="stat-divider"></div>
       </div>
       <div class="stat-item reveal reveal-delay-3">
-        <div class="stat-number"><span class="counter" data-target="100">0</span><span class="stat-suffix">%</span></div>
+        <div class="stat-number"><span class="counter" data-target="100">100</span><span class="stat-suffix">%</span></div>
         <div class="stat-label">Confidential</div>
         <div class="stat-divider"></div>
       </div>
@@ -1828,7 +1827,7 @@ footer::before {
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand-col">
-        <div class="footer-brand">Madison Troian <em>Psychotherapy</em></div>
+        <div class="footer-brand"><img src="/brand/mt-lockup-cream.svg" alt="Madison Troian, Registered Psychotherapist" width="246" height="52"></div>
         <div class="footer-tagline">Your story deserves to be heard.<br>Warm, collaborative therapy in Ontario.</div>
         <div class="footer-social">
           <a href="https://instagram.com/madisontroianpsychotherapy" target="_blank" rel="noopener" aria-label="Instagram">
@@ -1894,7 +1893,7 @@ footer::before {
 <script>
 // === LOADER ===
 window.addEventListener('load', function() {
-  setTimeout(function() { document.getElementById('loader').classList.add('hidden'); }, 1400);
+  var ld=document.getElementById('loader'); if(ld) ld.classList.add('hidden');
 });
 
 // === SCROLL HANDLING (progress, nav, back-to-top, floating CTA, active nav) ===
